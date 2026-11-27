@@ -10,7 +10,7 @@ const CONFIG = {
   // يسار: اسم داخلي (لا تغيّره)، يمين: عنوان العمود في الشيت
   columns: { id:"ID", title:"Name", image:"Image_URL", category:"Category", age:"Age", description:"Description", url:"Affiliate_Link", rating:"Rating", date:"Date" },
   // ===== روابط التواصل: ضع الرابط بين علامتي الاقتباس (الفارغ لا يعمل) =====
-  social: { "X":"", "https://www.youtube.com/@ice7m":"", "تلجرام":"", "https://discord.gg/kQH3heTRC":"", "تويتش":"", "فيسبوك":"", "تيك توك":"", "انستغرام":"" },
+  social: { "X":"https://x.com/icemu7", "يوتيوب":"https://www.youtube.com/@ice7m", "تلجرام":"", "ديسكورد":"https://discord.gg/kQH3heTRC", "تويتش":"", "فيسبوك":"", "تيك توك":"", "انستغرام":"" },
   // مقالات صفحة "ألعاب أخرى": أضف {title:"..", text:"..", url:".."}
   articles: []
 };
